@@ -1,5 +1,8 @@
 # 🔑 Criador de Chaveiros 3D Paramétrico
 
+> [!IMPORTANT]
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 Um customizador web local para criação e exportação de **chaveiros 3D personalizados** com texto, fontes cursivas e impressão multicolorida. Gerado e renderizado através do **OpenSCAD**, com pré-visualização 3D em tempo real no navegador.
 
 > **Modelo base 3D original por:** Vanessa Matos — [Customizable Name Keychains no MakerWorld](https://makerworld.com/pt/models/2679660-customizable-name-keychains)
